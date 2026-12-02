@@ -1,0 +1,4 @@
+/* Céréalia : boulangerie, pas resto -> nom en grand, bouton d'appel discret */
+.hero-name { font-size: clamp(3.2rem, 14vw, 6.5rem); line-height: .95; letter-spacing: -.01em; }
+.hero .hero-actions .btn-gold { background: transparent; color: #fff; border: 1px solid rgba(255,255,255,.7); box-shadow: none; padding: .55em 1.2em; font-size: .95rem; }
+.hero .hero-actions .btn-gold::before, .hero .hero-actions .btn-gold::after { display: none; }
